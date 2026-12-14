@@ -1,0 +1,58 @@
+2026-09-28 23:00:06,189 INFO    [phase3] Execution mode maker_entry | reference notional $568 per trade (Rs10000 x 10x / 2 concurrent)
+2026-09-28 23:00:06,189 INFO    [phase3] Round-trip fee: maker-in/maker-out 4.72 bp | maker-in/taker-out 8.26 bp | taker/taker 11.80 bp
+2026-09-28 23:00:10,101 INFO    [phase3] Execution mode maker_entry | reference notional $568 per trade (Rs10000 x 10x / 2 concurrent)
+2026-09-28 23:00:10,101 INFO    [phase3] Round-trip fee: maker-in/maker-out 4.72 bp | maker-in/taker-out 8.26 bp | taker/taker 11.80 bp
+2026-09-28 23:00:16,421 INFO    [phase3] signal generation + labelling done in 6.3s
+2026-09-28 23:00:36,236 INFO    [phase3] null benchmark (20 reps) done in 18.4s
+2026-09-28 23:00:36,245 INFO    [phase3] PRIMARY SIGNALS, NO ML (maker_entry):
+        strategy  signals  trades  fill_rate  win_rate  null_win_rate  avg_win_bp  avg_loss_bp  exp_gross_bp  fee_bp  exp_net_bp  null_exp_net_bp  t_stat  hold_med  hold_le15
+     ou_residual  20872.0 13008.0      0.623     0.444          0.400      40.573      -62.016        -9.580   6.915     -16.494          -19.607 -27.084      10.0      1.000
+     session_orb   6379.0  4766.0      0.747     0.326          0.337      94.643      -75.781       -13.072   7.212     -20.284          -19.815 -12.948       9.0      0.656
+   skew_reversal   7872.0  4390.0      0.558     0.401          0.382      61.875      -78.243       -14.934   7.166     -22.100          -21.751 -15.599      10.0      1.000
+  trend_breakout   2485.0  2086.0      0.839     0.297          0.326     123.829      -85.862       -16.269   7.269     -23.537          -20.066  -8.533       8.0      0.668
+  vwap_reversion   5487.0  3834.0      0.699     0.459          0.370      42.905      -73.831       -13.470   6.743     -20.213          -20.018 -16.082       4.0      1.000
+xs_bounce_losers   2446.0  1752.0      0.716     0.442          0.400      85.542     -111.475       -17.406   6.918     -24.324          -24.115  -8.544       7.0      1.000
+ xs_fade_gainers   3881.0  3080.0      0.794     0.507          0.406      73.929     -115.755       -12.881   6.677     -19.558          -23.345  -9.938       6.0      1.000
+2026-09-28 23:00:36,253 INFO    [phase3] ALL: 32916 trades | win 41.9% | exp net -19.37 bp | gross -12.40 bp | fees 6.97 bp | hold<=10m 56.9% hold<=15m 92.9%
+2026-09-28 23:00:50,225 INFO    [phase3] Execution mode taker | reference notional $568 per trade (Rs10000 x 10x / 2 concurrent)
+2026-09-28 23:00:50,225 INFO    [phase3] Round-trip fee: maker-in/maker-out 4.72 bp | maker-in/taker-out 8.26 bp | taker/taker 11.80 bp
+2026-09-28 23:00:55,922 INFO    [phase3] signal generation + labelling done in 5.7s
+2026-09-28 23:01:05,417 INFO    [phase3] null benchmark (10 reps) done in 8.4s
+2026-09-28 23:01:05,426 INFO    [phase3] PRIMARY SIGNALS, NO ML (taker):
+        strategy  signals  trades  fill_rate  win_rate  null_win_rate  avg_win_bp  avg_loss_bp  exp_gross_bp  fee_bp  exp_net_bp  null_exp_net_bp  t_stat  hold_med  hold_le15
+     ou_residual  20873.0 20873.0        1.0     0.407          0.366      35.672      -57.458        -9.014  10.546     -19.560          -21.655 -44.484      12.0      1.000
+     session_orb   6379.0  6379.0        1.0     0.328          0.318      85.594      -72.621        -9.932  10.728     -20.660          -19.790 -16.054       9.0      0.662
+   skew_reversal   7872.0  7872.0        1.0     0.329          0.332      54.614      -59.624       -11.158  10.895     -22.052          -21.583 -24.819      14.0      1.000
+  trend_breakout   2485.0  2485.0        1.0     0.299          0.312     117.941      -83.575       -12.533  10.790     -23.323          -19.510  -9.490       8.0      0.677
+  vwap_reversion   5487.0  5487.0        1.0     0.420          0.322      38.999      -66.902       -11.989  10.406     -22.396          -21.216 -22.761       5.0      1.000
+xs_bounce_losers   2448.0  2448.0        1.0     0.448          0.390      81.432     -106.235       -11.708  10.429     -22.137          -24.141  -9.377       8.0      1.000
+ xs_fade_gainers   3881.0  3881.0        1.0     0.495          0.386      67.123     -112.289       -13.263  10.268     -23.530          -24.461 -14.049       7.0      1.000
+2026-09-28 23:01:05,427 INFO    [phase3] ALL: 49425 trades | win 38.9% | exp net -21.04 bp | gross -10.45 bp | fees 10.59 bp | hold<=10m 52.2% hold<=15m 94.0%
+2026-09-28 23:02:26,819 INFO    [phase3] Execution mode maker_entry | reference notional $568 per trade (Rs10000 x 10x / 2 concurrent)
+2026-09-28 23:02:26,819 INFO    [phase3] Round-trip fee: maker-in/maker-out 4.72 bp | maker-in/taker-out 8.26 bp | taker/taker 11.80 bp
+2026-09-28 23:02:32,774 INFO    [phase3] signal generation + labelling done in 6.0s
+2026-09-28 23:02:52,074 INFO    [phase3] null benchmark (20 reps) done in 17.9s
+2026-09-28 23:02:52,083 INFO    [phase3] PRIMARY SIGNALS, NO ML (maker_entry):
+        strategy  signals  trades  fill_rate  win_rate  null_win_rate  avg_win_bp  avg_loss_bp  exp_gross_bp  fee_bp  exp_net_bp  null_exp_net_bp  t_stat  hold_med  hold_le15
+     ou_residual  20872.0 13008.0      0.623     0.444          0.400      40.573      -62.016        -9.580   6.915     -16.494          -19.607 -27.084      10.0      1.000
+     session_orb   6379.0  4766.0      0.747     0.326          0.337      94.643      -75.781       -13.072   7.212     -20.284          -19.815 -12.948       9.0      0.656
+   skew_reversal   7872.0  4390.0      0.558     0.401          0.382      61.875      -78.243       -14.934   7.166     -22.100          -21.751 -15.599      10.0      1.000
+  trend_breakout   2485.0  2086.0      0.839     0.297          0.326     123.829      -85.862       -16.269   7.269     -23.537          -20.066  -8.533       8.0      0.668
+  vwap_reversion   5487.0  3834.0      0.699     0.459          0.370      42.905      -73.831       -13.470   6.743     -20.213          -20.018 -16.082       4.0      1.000
+xs_bounce_losers   2446.0  1752.0      0.716     0.442          0.400      85.542     -111.475       -17.406   6.918     -24.324          -24.115  -8.544       7.0      1.000
+ xs_fade_gainers   3881.0  3080.0      0.794     0.507          0.406      73.929     -115.755       -12.881   6.677     -19.558          -23.345  -9.938       6.0      1.000
+2026-09-28 23:02:52,089 INFO    [phase3] ALL: 32916 trades | win 41.9% | exp net -19.37 bp | gross -12.40 bp | fees 6.97 bp | hold<=10m 56.9% hold<=15m 92.9%
+2026-09-29 01:36:03,601 INFO    [phase3] Execution mode maker_entry | reference notional $568 per trade (Rs10000 x 10x / 2 concurrent)
+2026-09-29 01:36:03,602 INFO    [phase3] Round-trip fee: maker-in/maker-out 4.72 bp | maker-in/taker-out 8.26 bp | taker/taker 11.80 bp
+2026-09-29 01:36:10,311 INFO    [phase3] signal generation + labelling done in 6.7s
+2026-09-29 01:36:31,109 INFO    [phase3] null benchmark (20 reps) done in 19.4s
+2026-09-29 01:36:31,118 INFO    [phase3] PRIMARY SIGNALS, NO ML (maker_entry):
+        strategy  signals  trades  fill_rate  win_rate  null_win_rate  avg_win_bp  avg_loss_bp  exp_gross_bp  fee_bp  exp_net_bp  null_exp_net_bp  t_stat  hold_med  hold_le15
+     ou_residual  20872.0 13008.0      0.623     0.444          0.400      40.573      -62.016        -9.580   6.915     -16.494          -19.607 -27.084      10.0      1.000
+     session_orb   6379.0  4766.0      0.747     0.326          0.337      94.643      -75.781       -13.072   7.212     -20.284          -19.815 -12.948       9.0      0.656
+   skew_reversal   7872.0  4390.0      0.558     0.401          0.382      61.875      -78.243       -14.934   7.166     -22.100          -21.751 -15.599      10.0      1.000
+  trend_breakout   2485.0  2086.0      0.839     0.297          0.326     123.829      -85.862       -16.269   7.269     -23.537          -20.066  -8.533       8.0      0.668
+  vwap_reversion   5487.0  3834.0      0.699     0.459          0.370      42.905      -73.831       -13.470   6.743     -20.213          -20.018 -16.082       4.0      1.000
+xs_bounce_losers   2446.0  1752.0      0.716     0.442          0.400      85.542     -111.475       -17.406   6.918     -24.324          -24.115  -8.544       7.0      1.000
+ xs_fade_gainers   3881.0  3080.0      0.794     0.507          0.406      73.929     -115.755       -12.881   6.677     -19.558          -23.345  -9.938       6.0      1.000
+2026-09-29 01:36:31,125 INFO    [phase3] ALL: 32916 trades | win 41.9% | exp net -19.37 bp | gross -12.40 bp | fees 6.97 bp | hold<=10m 56.9% hold<=15m 92.9%

@@ -1,0 +1,15 @@
+requests>=2.31.0
+python-dotenv>=1.0.0
+numpy>=1.26
+pandas>=2.2
+pyarrow>=15
+scipy>=1.11
+scikit-learn>=1.4
+lightgbm>=4.3
+xgboost>=2.0
+optuna>=3.6
+hmmlearn>=0.3
+matplotlib>=3.8
+# PyTorch: CPU build is enough for the small nets used here.
+# With an NVIDIA GPU install the CUDA build from pytorch.org instead.
+torch>=2.2

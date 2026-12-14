@@ -1,0 +1,44 @@
+2026-09-28 22:50:10,444 INFO    [phase1] market series done in 1.0s
+2026-09-28 22:50:11,930 INFO    [phase1] look-ahead check passed for ETHUSD at 2026-08-23 19:51:00+00:00 (50 features)
+2026-09-28 22:50:16,804 INFO    [phase1] base features for 5 symbols done in 4.9s
+2026-09-28 22:50:17,082 INFO    [phase1] cross-sectional ranks done in 0.3s
+2026-09-28 22:50:23,034 INFO    [phase1] 5 symbols written; 5 are tradeable at least some of the time; 3 tradeable >50% of minutes
+2026-09-28 22:50:23,037 INFO    [phase1] Top by tradeable share:
+ symbol  tradeable_pct  median_adv_usd  median_stale  median_sigma15_bp
+ BTCUSD          97.78    8.384115e+08      0.000000          15.574846
+ ETHUSD          97.78    5.472606e+08      0.000000          21.129068
+ SOLUSD          97.78    9.216741e+07      0.007639          24.054514
+LINKUSD          27.14    1.663016e+06      0.534722          29.590250
+ APTUSD           0.62    1.280434e+04      0.968056          45.431194
+2026-09-28 22:50:26,420 INFO    [phase1] market series done in 0.3s
+2026-09-28 22:50:27,301 INFO    [phase1] look-ahead check passed for ETHUSD at 2026-08-23 19:51:00+00:00 (50 features)
+2026-09-28 22:51:39,727 INFO    [phase1] base features for 76 symbols done in 72.4s
+2026-09-28 22:51:45,301 INFO    [phase1] cross-sectional ranks done in 5.6s
+2026-09-28 22:53:10,710 INFO    [phase1] 76 symbols written; 71 are tradeable at least some of the time; 9 tradeable >50% of minutes
+2026-09-28 22:53:10,714 INFO    [phase1] Top by tradeable share:
+  symbol  tradeable_pct  median_adv_usd  median_stale  median_sigma15_bp
+ PAXGUSD          97.78    1.401570e+08      0.022222          10.607580
+  SOLUSD          97.78    9.216741e+07      0.007639          24.054514
+  ETHUSD          97.78    5.472606e+08      0.000000          21.129068
+  BTCUSD          97.78    8.384115e+08      0.000000          15.574846
+  XRPUSD          97.78    9.741508e+06      0.042361          23.997190
+  AKEUSD          97.07    2.039771e+07      0.013194         155.061508
+ BEATUSD          80.35    5.594898e+06      0.072917         103.595703
+ DOGEUSD          66.19    2.882684e+06      0.316667          26.608130
+  ZECUSD          64.04    3.347404e+06      0.268750          45.232456
+SKYAIUSD          45.65    6.111438e+05      0.338889          86.656403
+  UNIUSD          42.79    1.580945e+06      0.459722          48.856586
+  LABUSD          35.58    5.171234e+05      0.361806          97.533966
+  VVVUSD          29.45    6.418898e+05      0.567361          59.957962
+ LINKUSD          27.14    1.663016e+06      0.534722          29.590250
+  ADAUSD          24.44    7.313881e+05      0.501389          41.741451
+RIVERUSD          23.42    6.979979e+05      0.524306          51.923958
+ AAVEUSD          20.79    2.286345e+06      0.560417          36.686810
+KAITOUSD          18.45    1.592652e+05      0.756250          64.880409
+ SAGAUSD          18.44    1.680225e+04      0.915278          52.988106
+  DOTUSD          17.55    2.750203e+05      0.743750          39.933975
+ NEARUSD          15.08    9.722534e+04      0.881250          49.061970
+  LTCUSD          14.66    1.342466e+06      0.586806          25.030821
+  BNBUSD          13.25    2.350466e+06      0.541667          17.302570
+ AVAXUSD          12.61    7.662500e+05      0.682639          31.677729
+  ENAUSD          11.99    9.492721e+04      0.834722          56.534180

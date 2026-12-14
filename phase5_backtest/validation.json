@@ -1,0 +1,50 @@
+{
+  "chosen_model": "p_full_hybrid",
+  "chosen_ev_min_bp": 3.0,
+  "holdout": {
+    "trades": 39,
+    "days": 25,
+    "trades_per_day": 1.56,
+    "final_equity": 6565.303318786123,
+    "total_return_pct": -34.34696681213877,
+    "max_drawdown_pct": -49.12490682249023,
+    "sharpe": -5.040974409997748,
+    "sortino": -14.152590537876156,
+    "pct_days_positive": 28.000000000000004,
+    "win_rate": 46.15384615384615,
+    "avg_win_inr": 267.0942186368078,
+    "avg_loss_inr": -392.49488650840084,
+    "payoff": 0.6805036901572245,
+    "profit_factor": 0.583288877277621,
+    "exp_net_bp": -19.515863206766422,
+    "exp_gross_bp": -12.798940129843343,
+    "fees_inr": 1176.1067863113758,
+    "gross_pnl_inr": -2258.5898949025013,
+    "hold_median_min": 9.0,
+    "hold_le10_pct": 64.1025641025641,
+    "hold_le15_pct": 94.87179487179486,
+    "max_losing_streak": 5,
+    "liquidations": 0
+  },
+  "deflated_sharpe": {
+    "sr_daily": -0.26385665993579094,
+    "sr_annual": -5.040974409997747,
+    "n_days": 25,
+    "n_trials": 80,
+    "psr_vs_0": 0.14123597551078,
+    "sr_star_daily": 0.6913678072593464,
+    "dsr": 4.992171236474375e-05,
+    "skew": 1.3659983648188307,
+    "kurtosis": 5.942833938702751
+  },
+  "sharpe_bootstrap_95ci": [
+    -17.41638585170111,
+    -5.343768142344873,
+    2.151513439084875
+  ],
+  "random_selection_p_value": 0.5066666666666667,
+  "holdout_exp_net_bp": -19.515863206766422,
+  "random_exp_net_bp_mean": -19.489132074377636,
+  "verdict": "FAIL",
+  "verdict_rule": "PASS needs DSR > 0.95 on the holdout AND positive holdout return AND ML selection beating random subsets at p < 0.05"
+}

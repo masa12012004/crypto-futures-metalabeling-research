@@ -1,0 +1,41 @@
+2026-09-28 22:55:43,116 INFO    [phase2] HMM walk-forward (daily refit, forward-filtered) done in 77.2s
+2026-09-28 22:55:45,709 INFO    [phase2] BOCPD done in 2.6s
+2026-09-28 22:55:55,181 INFO    [phase2] symbol regimes for 76 symbols done in 9.4s
+2026-09-28 22:55:55,189 INFO    [phase2] HMM state occupancy (filtered): {'calm': 0.247, 'normal': 0.521, 'turbulent': 0.231}
+2026-09-28 22:55:55,189 INFO    [phase2] HMM median state duration: 45 min | BOCPD mean P(change): 0.0104
+2026-09-28 22:55:55,189 INFO    [phase2] Avg transition matrix (calm/normal/turbulent):
+[[0.934 0.059 0.007]
+ [0.028 0.915 0.057]
+ [0.001 0.144 0.855]]
+2026-09-28 22:55:55,201 INFO    [phase2] Per-symbol regime cells (mean share, median |fwd15| bp):
+               share  fwd15_abs_bp
+trend vol                         
+down  highvol  0.008       205.872
+      lowvol   0.013        59.002
+range highvol  0.545        68.784
+      lowvol   0.240        39.956
+      midvol   0.318        51.571
+up    highvol  0.009        59.555
+      lowvol   0.012         5.645
+      midvol   0.005         9.258
+2026-09-28 22:57:35,135 INFO    [phase2] HMM walk-forward (daily refit, forward-filtered) done in 78.6s
+2026-09-28 22:57:37,755 INFO    [phase2] BOCPD done in 2.6s
+2026-09-28 22:57:47,352 INFO    [phase2] symbol regimes for 76 symbols done in 9.5s
+2026-09-28 22:57:47,359 INFO    [phase2] HMM state occupancy (filtered): {'calm': 0.247, 'normal': 0.521, 'turbulent': 0.231}
+2026-09-28 22:57:47,359 INFO    [phase2] HMM median state duration: 45 min | BOCPD mean P(change): 0.0104
+2026-09-28 22:57:47,359 INFO    [phase2] Avg transition matrix (calm/normal/turbulent):
+[[0.934 0.059 0.007]
+ [0.028 0.915 0.057]
+ [0.001 0.144 0.855]]
+2026-09-28 22:57:47,368 INFO    [phase2] Per-symbol regime cells (mean share, median |fwd15| bp):
+               share  fwd15_abs_bp
+trend vol                         
+down  highvol  0.026        50.149
+      lowvol   0.020        28.001
+      midvol   0.018        36.567
+range highvol  0.499        69.071
+      lowvol   0.220        41.767
+      midvol   0.289        52.055
+up    highvol  0.033        79.757
+      lowvol   0.017        25.394
+      midvol   0.016        40.096

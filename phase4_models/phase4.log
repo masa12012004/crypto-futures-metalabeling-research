@@ -1,0 +1,174 @@
+2026-09-28 23:06:11,553 INFO    [phase4] dataset build done in 4.1s
+2026-09-28 23:06:11,555 INFO    [phase4] dataset: 32916 filled events, 75 tabular features, sequence (32916, 60, 8), base win rate 0.419
+2026-09-28 23:06:56,583 INFO    [phase4] [2026-07-23 00:00:00+00:00] FULL retrain n=6086 in 45s | val AUC {'lgbm': 0.623, 'xgb': 0.628, 'lstm': 0.62, 'gru': 0.616, 'lstm_gru': 0.61, 'hybrid': 0.625}
+2026-09-28 23:07:23,031 INFO    [phase4] [2026-07-24 00:00:00+00:00] FULL retrain n=6241 in 16s | val AUC {'lgbm': 0.63, 'xgb': 0.639, 'lstm': 0.621, 'gru': 0.613, 'lstm_gru': 0.611, 'hybrid': 0.634}
+2026-09-28 23:07:48,678 INFO    [phase4] [2026-07-25 00:00:00+00:00] FULL retrain n=6442 in 15s | val AUC {'lgbm': 0.646, 'xgb': 0.655, 'lstm': 0.633, 'gru': 0.628, 'lstm_gru': 0.626, 'hybrid': 0.64}
+2026-09-28 23:08:14,758 INFO    [phase4] [2026-07-26 00:00:00+00:00] FULL retrain n=6577 in 16s | val AUC {'lgbm': 0.646, 'xgb': 0.652, 'lstm': 0.622, 'gru': 0.613, 'lstm_gru': 0.617, 'hybrid': 0.643}
+2026-09-28 23:08:37,608 INFO    [phase4] [2026-07-27 00:00:00+00:00] FULL retrain n=6870 in 13s | val AUC {'lgbm': 0.625, 'xgb': 0.638, 'lstm': 0.592, 'gru': 0.579, 'lstm_gru': 0.586, 'hybrid': 0.618}
+2026-09-28 23:08:57,319 INFO    [phase4] [2026-07-28 00:00:00+00:00] FULL retrain n=7172 in 10s | val AUC {'lgbm': 0.591, 'xgb': 0.599, 'lstm': 0.567, 'gru': 0.572, 'lstm_gru': 0.554, 'hybrid': 0.588}
+2026-09-28 23:09:15,587 INFO    [phase4] [2026-07-29 00:00:00+00:00] FULL retrain n=7382 in 9s | val AUC {'lgbm': 0.549, 'xgb': 0.557, 'lstm': 0.54, 'gru': 0.507, 'lstm_gru': 0.525, 'hybrid': 0.553}
+2026-09-28 23:10:31,502 INFO    [phase4] [2026-07-30 00:00:00+00:00] FULL retrain n=7649 in 66s | val AUC {'lgbm': 0.564, 'xgb': 0.576, 'lstm': 0.539, 'gru': 0.537, 'lstm_gru': 0.524, 'hybrid': 0.572}
+2026-09-28 23:10:53,659 INFO    [phase4] [2026-07-31 00:00:00+00:00] FULL retrain n=7906 in 12s | val AUC {'lgbm': 0.565, 'xgb': 0.569, 'lstm': 0.551, 'gru': 0.544, 'lstm_gru': 0.537, 'hybrid': 0.561}
+2026-09-28 23:11:17,378 INFO    [phase4] [2026-08-01 00:00:00+00:00] FULL retrain n=8121 in 14s | val AUC {'lgbm': 0.574, 'xgb': 0.572, 'lstm': 0.553, 'gru': 0.553, 'lstm_gru': 0.551, 'hybrid': 0.575}
+2026-09-28 23:11:48,759 INFO    [phase4] [2026-08-02 00:00:00+00:00] FULL retrain n=8322 in 21s | val AUC {'lgbm': 0.598, 'xgb': 0.594, 'lstm': 0.568, 'gru': 0.562, 'lstm_gru': 0.567, 'hybrid': 0.598}
+2026-09-28 23:12:18,380 INFO    [phase4] [2026-08-03 00:00:00+00:00] FULL retrain n=8538 in 20s | val AUC {'lgbm': 0.628, 'xgb': 0.626, 'lstm': 0.6, 'gru': 0.596, 'lstm_gru': 0.584, 'hybrid': 0.624}
+2026-09-28 23:12:44,021 INFO    [phase4] [2026-08-04 00:00:00+00:00] FULL retrain n=8810 in 16s | val AUC {'lgbm': 0.622, 'xgb': 0.611, 'lstm': 0.576, 'gru': 0.58, 'lstm_gru': 0.566, 'hybrid': 0.62}
+2026-09-28 23:13:08,748 INFO    [phase4] [2026-08-05 00:00:00+00:00] FULL retrain n=9071 in 15s | val AUC {'lgbm': 0.625, 'xgb': 0.616, 'lstm': 0.565, 'gru': 0.591, 'lstm_gru': 0.576, 'hybrid': 0.599}
+2026-09-28 23:14:53,524 INFO    [phase4] [2026-08-06 00:00:00+00:00] FULL retrain n=9246 in 95s | val AUC {'lgbm': 0.627, 'xgb': 0.623, 'lstm': 0.584, 'gru': 0.591, 'lstm_gru': 0.588, 'hybrid': 0.611}
+2026-09-28 23:15:28,112 INFO    [phase4] [2026-08-07 00:00:00+00:00] FULL retrain n=9521 in 25s | val AUC {'lgbm': 0.623, 'xgb': 0.617, 'lstm': 0.598, 'gru': 0.585, 'lstm_gru': 0.585, 'hybrid': 0.621}
+2026-09-28 23:16:00,011 INFO    [phase4] [2026-08-08 00:00:00+00:00] FULL retrain n=9734 in 23s | val AUC {'lgbm': 0.613, 'xgb': 0.614, 'lstm': 0.576, 'gru': 0.575, 'lstm_gru': 0.571, 'hybrid': 0.609}
+2026-09-28 23:16:31,969 INFO    [phase4] [2026-08-09 00:00:00+00:00] FULL retrain n=9900 in 23s | val AUC {'lgbm': 0.608, 'xgb': 0.608, 'lstm': 0.583, 'gru': 0.577, 'lstm_gru': 0.577, 'hybrid': 0.597}
+2026-09-28 23:17:05,738 INFO    [phase4] [2026-08-10 00:00:00+00:00] FULL retrain n=10134 in 24s | val AUC {'lgbm': 0.64, 'xgb': 0.633, 'lstm': 0.592, 'gru': 0.6, 'lstm_gru': 0.617, 'hybrid': 0.626}
+2026-09-28 23:17:40,214 INFO    [phase4] [2026-08-11 00:00:00+00:00] FULL retrain n=10371 in 25s | val AUC {'lgbm': 0.638, 'xgb': 0.645, 'lstm': 0.612, 'gru': 0.609, 'lstm_gru': 0.622, 'hybrid': 0.633}
+2026-09-28 23:18:13,635 INFO    [phase4] [2026-08-12 00:00:00+00:00] FULL retrain n=10580 in 24s | val AUC {'lgbm': 0.636, 'xgb': 0.636, 'lstm': 0.605, 'gru': 0.605, 'lstm_gru': 0.602, 'hybrid': 0.625}
+2026-09-28 23:19:35,679 INFO    [phase4] [2026-08-13 00:00:00+00:00] FULL retrain n=10814 in 73s | val AUC {'lgbm': 0.638, 'xgb': 0.632, 'lstm': 0.614, 'gru': 0.592, 'lstm_gru': 0.597, 'hybrid': 0.626}
+2026-09-28 23:20:08,742 INFO    [phase4] [2026-08-14 00:00:00+00:00] FULL retrain n=11074 in 23s | val AUC {'lgbm': 0.623, 'xgb': 0.625, 'lstm': 0.587, 'gru': 0.582, 'lstm_gru': 0.583, 'hybrid': 0.621}
+2026-09-28 23:20:42,116 INFO    [phase4] [2026-08-15 00:00:00+00:00] FULL retrain n=11217 in 23s | val AUC {'lgbm': 0.618, 'xgb': 0.62, 'lstm': 0.577, 'gru': 0.584, 'lstm_gru': 0.587, 'hybrid': 0.616}
+2026-09-28 23:21:19,377 INFO    [phase4] [2026-08-16 00:00:00+00:00] FULL retrain n=11363 in 27s | val AUC {'lgbm': 0.619, 'xgb': 0.619, 'lstm': 0.584, 'gru': 0.573, 'lstm_gru': 0.589, 'hybrid': 0.615}
+2026-09-28 23:21:49,528 INFO    [phase4] [2026-08-17 00:00:00+00:00] FULL retrain n=11556 in 21s | val AUC {'lgbm': 0.625, 'xgb': 0.622, 'lstm': 0.59, 'gru': 0.576, 'lstm_gru': 0.539, 'hybrid': 0.631}
+2026-09-28 23:22:22,454 INFO    [phase4] [2026-08-18 00:00:00+00:00] FULL retrain n=11848 in 23s | val AUC {'lgbm': 0.63, 'xgb': 0.63, 'lstm': 0.58, 'gru': 0.567, 'lstm_gru': 0.577, 'hybrid': 0.623}
+2026-09-28 23:23:00,275 INFO    [phase4] [2026-08-19 00:00:00+00:00] FULL retrain n=12045 in 28s | val AUC {'lgbm': 0.626, 'xgb': 0.622, 'lstm': 0.58, 'gru': 0.575, 'lstm_gru': 0.589, 'hybrid': 0.623}
+2026-09-28 23:24:25,479 INFO    [phase4] [2026-08-20 00:00:00+00:00] FULL retrain n=12422 in 75s | val AUC {'lgbm': 0.626, 'xgb': 0.622, 'lstm': 0.591, 'gru': 0.586, 'lstm_gru': 0.563, 'hybrid': 0.618}
+2026-09-28 23:25:00,583 INFO    [phase4] [2026-08-21 00:00:00+00:00] FULL retrain n=12769 in 26s | val AUC {'lgbm': 0.628, 'xgb': 0.626, 'lstm': 0.605, 'gru': 0.59, 'lstm_gru': 0.61, 'hybrid': 0.621}
+2026-09-28 23:25:38,313 INFO    [phase4] [2026-08-22 00:00:00+00:00] FULL retrain n=13284 in 28s | val AUC {'lgbm': 0.623, 'xgb': 0.622, 'lstm': 0.603, 'gru': 0.593, 'lstm_gru': 0.607, 'hybrid': 0.617}
+2026-09-28 23:26:08,637 INFO    [phase4] [2026-08-23 00:00:00+00:00] FULL retrain n=13865 in 20s | val AUC {'lgbm': 0.589, 'xgb': 0.589, 'lstm': 0.577, 'gru': 0.573, 'lstm_gru': 0.575, 'hybrid': 0.571}
+2026-09-28 23:26:39,429 INFO    [phase4] [2026-08-24 00:00:00+00:00] FULL retrain n=14525 in 20s | val AUC {'lgbm': 0.578, 'xgb': 0.578, 'lstm': 0.562, 'gru': 0.567, 'lstm_gru': 0.57, 'hybrid': 0.575}
+2026-09-28 23:27:13,323 INFO    [phase4] [2026-08-25 00:00:00+00:00] FULL retrain n=15177 in 22s | val AUC {'lgbm': 0.573, 'xgb': 0.57, 'lstm': 0.56, 'gru': 0.562, 'lstm_gru': 0.561, 'hybrid': 0.573}
+2026-09-28 23:27:49,356 INFO    [phase4] [2026-08-26 00:00:00+00:00] FULL retrain n=15672 in 24s | val AUC {'lgbm': 0.582, 'xgb': 0.576, 'lstm': 0.567, 'gru': 0.517, 'lstm_gru': 0.573, 'hybrid': 0.576}
+2026-09-28 23:29:27,064 INFO    [phase4] [2026-08-27 00:00:00+00:00] FULL retrain n=16049 in 85s | val AUC {'lgbm': 0.58, 'xgb': 0.584, 'lstm': 0.573, 'gru': 0.567, 'lstm_gru': 0.577, 'hybrid': 0.592}
+2026-09-28 23:30:06,198 INFO    [phase4] [2026-08-28 00:00:00+00:00] FULL retrain n=16342 in 25s | val AUC {'lgbm': 0.593, 'xgb': 0.59, 'lstm': 0.583, 'gru': 0.589, 'lstm_gru': 0.585, 'hybrid': 0.602}
+2026-09-28 23:30:43,386 INFO    [phase4] [2026-08-29 00:00:00+00:00] FULL retrain n=16742 in 22s | val AUC {'lgbm': 0.59, 'xgb': 0.585, 'lstm': 0.584, 'gru': 0.55, 'lstm_gru': 0.578, 'hybrid': 0.603}
+2026-09-28 23:31:25,529 INFO    [phase4] [2026-08-30 00:00:00+00:00] FULL retrain n=17037 in 27s | val AUC {'lgbm': 0.592, 'xgb': 0.586, 'lstm': 0.567, 'gru': 0.574, 'lstm_gru': 0.573, 'hybrid': 0.59}
+2026-09-28 23:32:10,112 INFO    [phase4] [2026-08-31 00:00:00+00:00] FULL retrain n=17385 in 29s | val AUC {'lgbm': 0.584, 'xgb': 0.588, 'lstm': 0.573, 'gru': 0.582, 'lstm_gru': 0.574, 'hybrid': 0.597}
+2026-09-28 23:32:57,992 INFO    [phase4] [2026-09-01 00:00:00+00:00] FULL retrain n=17678 in 33s | val AUC {'lgbm': 0.598, 'xgb': 0.6, 'lstm': 0.586, 'gru': 0.599, 'lstm_gru': 0.587, 'hybrid': 0.608}
+2026-09-28 23:33:46,085 INFO    [phase4] [2026-09-02 00:00:00+00:00] FULL retrain n=18091 in 32s | val AUC {'lgbm': 0.598, 'xgb': 0.597, 'lstm': 0.599, 'gru': 0.591, 'lstm_gru': 0.593, 'hybrid': 0.6}
+2026-09-28 23:35:36,591 INFO    [phase4] [2026-09-03 00:00:00+00:00] FULL retrain n=18552 in 94s | val AUC {'lgbm': 0.59, 'xgb': 0.594, 'lstm': 0.579, 'gru': 0.579, 'lstm_gru': 0.568, 'hybrid': 0.6}
+2026-09-28 23:36:25,120 INFO    [phase4] [2026-09-04 00:00:00+00:00] FULL retrain n=18996 in 32s | val AUC {'lgbm': 0.586, 'xgb': 0.587, 'lstm': 0.57, 'gru': 0.567, 'lstm_gru': 0.561, 'hybrid': 0.587}
+2026-09-28 23:37:10,711 INFO    [phase4] [2026-09-05 00:00:00+00:00] FULL retrain n=19462 in 29s | val AUC {'lgbm': 0.587, 'xgb': 0.588, 'lstm': 0.564, 'gru': 0.567, 'lstm_gru': 0.575, 'hybrid': 0.588}
+2026-09-28 23:37:52,378 INFO    [phase4] [2026-09-06 00:00:00+00:00] FULL retrain n=19886 in 26s | val AUC {'lgbm': 0.597, 'xgb': 0.6, 'lstm': 0.546, 'gru': 0.576, 'lstm_gru': 0.572, 'hybrid': 0.592}
+2026-09-28 23:38:37,389 INFO    [phase4] [2026-09-07 00:00:00+00:00] FULL retrain n=20272 in 29s | val AUC {'lgbm': 0.596, 'xgb': 0.596, 'lstm': 0.576, 'gru': 0.571, 'lstm_gru': 0.577, 'hybrid': 0.589}
+2026-09-28 23:39:22,556 INFO    [phase4] [2026-09-08 00:00:00+00:00] FULL retrain n=20819 in 29s | val AUC {'lgbm': 0.583, 'xgb': 0.587, 'lstm': 0.56, 'gru': 0.556, 'lstm_gru': 0.564, 'hybrid': 0.58}
+2026-09-28 23:40:05,632 INFO    [phase4] [2026-09-09 00:00:00+00:00] FULL retrain n=21454 in 28s | val AUC {'lgbm': 0.587, 'xgb': 0.589, 'lstm': 0.557, 'gru': 0.549, 'lstm_gru': 0.565, 'hybrid': 0.577}
+2026-09-28 23:42:19,879 INFO    [phase4] [2026-09-10 00:00:00+00:00] FULL retrain n=22027 in 119s | val AUC {'lgbm': 0.596, 'xgb': 0.592, 'lstm': 0.576, 'gru': 0.578, 'lstm_gru': 0.579, 'hybrid': 0.58}
+2026-09-28 23:43:12,522 INFO    [phase4] [2026-09-11 00:00:00+00:00] FULL retrain n=22546 in 37s | val AUC {'lgbm': 0.602, 'xgb': 0.602, 'lstm': 0.586, 'gru': 0.575, 'lstm_gru': 0.584, 'hybrid': 0.59}
+2026-09-28 23:44:05,214 INFO    [phase4] [2026-09-12 00:00:00+00:00] FULL retrain n=23051 in 37s | val AUC {'lgbm': 0.599, 'xgb': 0.603, 'lstm': 0.58, 'gru': 0.581, 'lstm_gru': 0.583, 'hybrid': 0.591}
+2026-09-28 23:45:00,429 INFO    [phase4] [2026-09-13 00:00:00+00:00] FULL retrain n=23477 in 39s | val AUC {'lgbm': 0.605, 'xgb': 0.603, 'lstm': 0.584, 'gru': 0.581, 'lstm_gru': 0.584, 'hybrid': 0.593}
+2026-09-28 23:45:50,548 INFO    [phase4] [2026-09-14 00:00:00+00:00] FULL retrain n=23911 in 33s | val AUC {'lgbm': 0.604, 'xgb': 0.602, 'lstm': 0.587, 'gru': 0.583, 'lstm_gru': 0.592, 'hybrid': 0.596}
+2026-09-28 23:46:51,733 INFO    [phase4] [2026-09-15 00:00:00+00:00] FULL retrain n=24366 in 44s | val AUC {'lgbm': 0.611, 'xgb': 0.609, 'lstm': 0.598, 'gru': 0.601, 'lstm_gru': 0.598, 'hybrid': 0.604}
+2026-09-28 23:47:58,541 INFO    [phase4] [2026-09-16 00:00:00+00:00] FULL retrain n=24843 in 49s | val AUC {'lgbm': 0.619, 'xgb': 0.614, 'lstm': 0.599, 'gru': 0.595, 'lstm_gru': 0.596, 'hybrid': 0.611}
+2026-09-28 23:50:21,643 INFO    [phase4] [2026-09-17 00:00:00+00:00] FULL retrain n=25310 in 125s | val AUC {'lgbm': 0.626, 'xgb': 0.627, 'lstm': 0.6, 'gru': 0.6, 'lstm_gru': 0.604, 'hybrid': 0.623}
+2026-09-28 23:51:26,563 INFO    [phase4] [2026-09-18 00:00:00+00:00] FULL retrain n=25911 in 48s | val AUC {'lgbm': 0.623, 'xgb': 0.623, 'lstm': 0.597, 'gru': 0.598, 'lstm_gru': 0.601, 'hybrid': 0.62}
+2026-09-28 23:52:31,703 INFO    [phase4] [2026-09-19 00:00:00+00:00] FULL retrain n=26525 in 48s | val AUC {'lgbm': 0.617, 'xgb': 0.617, 'lstm': 0.589, 'gru': 0.59, 'lstm_gru': 0.594, 'hybrid': 0.617}
+2026-09-28 23:53:55,671 INFO    [phase4] [2026-09-20 00:00:00+00:00] FULL retrain n=27163 in 67s | val AUC {'lgbm': 0.623, 'xgb': 0.623, 'lstm': 0.597, 'gru': 0.596, 'lstm_gru': 0.599, 'hybrid': 0.623}
+2026-09-28 23:55:14,897 INFO    [phase4] [2026-09-21 00:00:00+00:00] FULL retrain n=27838 in 61s | val AUC {'lgbm': 0.624, 'xgb': 0.625, 'lstm': 0.594, 'gru': 0.594, 'lstm_gru': 0.602, 'hybrid': 0.623}
+2026-09-28 23:56:26,832 INFO    [phase4] [2026-09-22 00:00:00+00:00] FULL retrain n=28476 in 53s | val AUC {'lgbm': 0.623, 'xgb': 0.625, 'lstm': 0.592, 'gru': 0.583, 'lstm_gru': 0.588, 'hybrid': 0.62}
+2026-09-28 23:57:42,302 INFO    [phase4] [2026-09-23 00:00:00+00:00] FULL retrain n=29058 in 57s | val AUC {'lgbm': 0.62, 'xgb': 0.621, 'lstm': 0.599, 'gru': 0.598, 'lstm_gru': 0.6, 'hybrid': 0.617}
+2026-09-29 00:00:14,951 INFO    [phase4] [2026-09-24 00:00:00+00:00] FULL retrain n=29719 in 134s | val AUC {'lgbm': 0.612, 'xgb': 0.609, 'lstm': 0.591, 'gru': 0.59, 'lstm_gru': 0.59, 'hybrid': 0.607}
+2026-09-29 00:01:32,725 INFO    [phase4] [2026-09-25 00:00:00+00:00] FULL retrain n=30374 in 58s | val AUC {'lgbm': 0.602, 'xgb': 0.603, 'lstm': 0.593, 'gru': 0.58, 'lstm_gru': 0.588, 'hybrid': 0.598}
+2026-09-29 00:02:45,136 INFO    [phase4] [2026-09-26 00:00:00+00:00] FULL retrain n=31027 in 52s | val AUC {'lgbm': 0.609, 'xgb': 0.609, 'lstm': 0.593, 'gru': 0.588, 'lstm_gru': 0.591, 'hybrid': 0.606}
+2026-09-29 00:03:56,565 INFO    [phase4] [2026-09-27 00:00:00+00:00] FULL retrain n=31580 in 52s | val AUC {'lgbm': 0.606, 'xgb': 0.606, 'lstm': 0.59, 'gru': 0.586, 'lstm_gru': 0.593, 'hybrid': 0.604}
+2026-09-29 00:05:27,138 INFO    [phase4] [2026-09-28 00:00:00+00:00] FULL retrain n=32229 in 70s | val AUC {'lgbm': 0.602, 'xgb': 0.6, 'lstm': 0.591, 'gru': 0.592, 'lstm_gru': 0.59, 'hybrid': 0.596}
+2026-09-29 00:05:44,709 INFO    [phase4] walk-forward done in 3573.2s
+2026-09-29 00:10:39,312 INFO    [phase4] dataset build done in 4.7s
+2026-09-29 00:10:39,313 INFO    [phase4] dataset: 32916 filled events, 75 tabular features, sequence (32916, 60, 8), base win rate 0.419
+2026-09-29 00:11:27,803 INFO    [phase4] [2026-07-23 00:00:00+00:00] FULL retrain n=6086 in 48s | val AUC {'lgbm': 0.616, 'xgb': 0.625, 'lstm': 0.619, 'gru': 0.616, 'lstm_gru': 0.61, 'hybrid': 0.625}
+2026-09-29 00:11:35,491 INFO    [phase4] walk-forward done in 56.2s
+2026-09-29 00:14:21,588 INFO    [phase4] production full bundle saved: n=32916 val AUC {'lgbm': 0.606, 'xgb': 0.608, 'lstm': 0.6, 'gru': 0.599, 'lstm_gru': 0.601, 'hybrid': 0.611}
+2026-09-29 00:14:24,818 INFO    [phase4] production fast bundle saved: n=8597 val AUC {'lgbm': 0.618, 'xgb': 0.621, 'hybrid': 0.633}
+2026-09-29 00:14:37,673 INFO    [phase4] dataset build done in 4.2s
+2026-09-29 00:14:37,673 INFO    [phase4] dataset: 32916 filled events, 75 tabular features, sequence (32916, 60, 8), base win rate 0.419
+2026-09-29 00:31:40,276 INFO    [phase4] [2026-07-23 00:00:00+00:00] FULL retrain n=6086 in 1023s | val AUC {'lgbm': 0.616, 'xgb': 0.625, 'lstm': 0.612, 'gru': 0.616, 'lstm_gru': 0.61, 'hybrid': 0.625}
+2026-09-29 00:32:08,389 INFO    [phase4] [2026-07-24 00:00:00+00:00] FULL retrain n=6241 in 16s | val AUC {'lgbm': 0.628, 'xgb': 0.632, 'lstm': 0.621, 'gru': 0.613, 'lstm_gru': 0.611, 'hybrid': 0.642}
+2026-09-29 00:32:34,987 INFO    [phase4] [2026-07-25 00:00:00+00:00] FULL retrain n=6442 in 16s | val AUC {'lgbm': 0.637, 'xgb': 0.649, 'lstm': 0.633, 'gru': 0.628, 'lstm_gru': 0.626, 'hybrid': 0.646}
+2026-09-29 00:33:01,843 INFO    [phase4] [2026-07-26 00:00:00+00:00] FULL retrain n=6577 in 16s | val AUC {'lgbm': 0.638, 'xgb': 0.646, 'lstm': 0.622, 'gru': 0.613, 'lstm_gru': 0.617, 'hybrid': 0.646}
+2026-09-29 00:33:25,673 INFO    [phase4] [2026-07-27 00:00:00+00:00] FULL retrain n=6870 in 13s | val AUC {'lgbm': 0.622, 'xgb': 0.629, 'lstm': 0.592, 'gru': 0.579, 'lstm_gru': 0.586, 'hybrid': 0.618}
+2026-09-29 00:33:45,971 INFO    [phase4] [2026-07-28 00:00:00+00:00] FULL retrain n=7172 in 10s | val AUC {'lgbm': 0.592, 'xgb': 0.595, 'lstm': 0.567, 'gru': 0.572, 'lstm_gru': 0.554, 'hybrid': 0.578}
+2026-09-29 00:34:08,818 INFO    [phase4] [2026-07-29 00:00:00+00:00] FULL retrain n=7382 in 12s | val AUC {'lgbm': 0.546, 'xgb': 0.551, 'lstm': 0.54, 'gru': 0.507, 'lstm_gru': 0.525, 'hybrid': 0.527}
+2026-09-29 00:35:07,223 INFO    [phase4] [2026-07-30 00:00:00+00:00] FULL retrain n=7649 in 47s | val AUC {'lgbm': 0.567, 'xgb': 0.571, 'lstm': 0.539, 'gru': 0.537, 'lstm_gru': 0.524, 'hybrid': 0.556}
+2026-09-29 00:35:28,417 INFO    [phase4] [2026-07-31 00:00:00+00:00] FULL retrain n=7906 in 12s | val AUC {'lgbm': 0.568, 'xgb': 0.57, 'lstm': 0.551, 'gru': 0.544, 'lstm_gru': 0.537, 'hybrid': 0.577}
+2026-09-29 00:35:48,304 INFO    [phase4] [2026-08-01 00:00:00+00:00] FULL retrain n=8121 in 11s | val AUC {'lgbm': 0.573, 'xgb': 0.574, 'lstm': 0.553, 'gru': 0.553, 'lstm_gru': 0.551, 'hybrid': 0.548}
+2026-09-29 00:36:17,607 INFO    [phase4] [2026-08-02 00:00:00+00:00] FULL retrain n=8322 in 20s | val AUC {'lgbm': 0.596, 'xgb': 0.596, 'lstm': 0.568, 'gru': 0.562, 'lstm_gru': 0.567, 'hybrid': 0.603}
+2026-09-29 00:36:45,184 INFO    [phase4] [2026-08-03 00:00:00+00:00] FULL retrain n=8538 in 18s | val AUC {'lgbm': 0.628, 'xgb': 0.632, 'lstm': 0.6, 'gru': 0.596, 'lstm_gru': 0.584, 'hybrid': 0.613}
+2026-09-29 00:37:09,799 INFO    [phase4] [2026-08-04 00:00:00+00:00] FULL retrain n=8810 in 15s | val AUC {'lgbm': 0.618, 'xgb': 0.62, 'lstm': 0.576, 'gru': 0.58, 'lstm_gru': 0.566, 'hybrid': 0.615}
+2026-09-29 00:37:32,720 INFO    [phase4] [2026-08-05 00:00:00+00:00] FULL retrain n=9071 in 14s | val AUC {'lgbm': 0.622, 'xgb': 0.621, 'lstm': 0.565, 'gru': 0.591, 'lstm_gru': 0.576, 'hybrid': 0.603}
+2026-09-29 00:38:44,081 INFO    [phase4] [2026-08-06 00:00:00+00:00] FULL retrain n=9246 in 62s | val AUC {'lgbm': 0.626, 'xgb': 0.623, 'lstm': 0.584, 'gru': 0.591, 'lstm_gru': 0.588, 'hybrid': 0.608}
+2026-09-29 00:39:17,412 INFO    [phase4] [2026-08-07 00:00:00+00:00] FULL retrain n=9521 in 24s | val AUC {'lgbm': 0.624, 'xgb': 0.617, 'lstm': 0.598, 'gru': 0.585, 'lstm_gru': 0.585, 'hybrid': 0.627}
+2026-09-29 00:39:50,060 INFO    [phase4] [2026-08-08 00:00:00+00:00] FULL retrain n=9734 in 23s | val AUC {'lgbm': 0.621, 'xgb': 0.615, 'lstm': 0.576, 'gru': 0.575, 'lstm_gru': 0.571, 'hybrid': 0.609}
+2026-09-29 00:40:21,764 INFO    [phase4] [2026-08-09 00:00:00+00:00] FULL retrain n=9900 in 22s | val AUC {'lgbm': 0.611, 'xgb': 0.61, 'lstm': 0.583, 'gru': 0.577, 'lstm_gru': 0.577, 'hybrid': 0.598}
+2026-09-29 00:40:54,904 INFO    [phase4] [2026-08-10 00:00:00+00:00] FULL retrain n=10134 in 24s | val AUC {'lgbm': 0.634, 'xgb': 0.632, 'lstm': 0.592, 'gru': 0.6, 'lstm_gru': 0.617, 'hybrid': 0.621}
+2026-09-29 00:41:29,880 INFO    [phase4] [2026-08-11 00:00:00+00:00] FULL retrain n=10371 in 26s | val AUC {'lgbm': 0.645, 'xgb': 0.644, 'lstm': 0.612, 'gru': 0.609, 'lstm_gru': 0.622, 'hybrid': 0.639}
+2026-09-29 00:42:02,943 INFO    [phase4] [2026-08-12 00:00:00+00:00] FULL retrain n=10580 in 24s | val AUC {'lgbm': 0.634, 'xgb': 0.634, 'lstm': 0.605, 'gru': 0.605, 'lstm_gru': 0.602, 'hybrid': 0.631}
+2026-09-29 00:43:26,517 INFO    [phase4] [2026-08-13 00:00:00+00:00] FULL retrain n=10814 in 74s | val AUC {'lgbm': 0.637, 'xgb': 0.634, 'lstm': 0.614, 'gru': 0.592, 'lstm_gru': 0.597, 'hybrid': 0.632}
+2026-09-29 00:43:58,220 INFO    [phase4] [2026-08-14 00:00:00+00:00] FULL retrain n=11074 in 22s | val AUC {'lgbm': 0.631, 'xgb': 0.628, 'lstm': 0.587, 'gru': 0.582, 'lstm_gru': 0.583, 'hybrid': 0.617}
+2026-09-29 00:44:30,150 INFO    [phase4] [2026-08-15 00:00:00+00:00] FULL retrain n=11217 in 22s | val AUC {'lgbm': 0.62, 'xgb': 0.615, 'lstm': 0.577, 'gru': 0.584, 'lstm_gru': 0.587, 'hybrid': 0.615}
+2026-09-29 00:45:05,282 INFO    [phase4] [2026-08-16 00:00:00+00:00] FULL retrain n=11363 in 26s | val AUC {'lgbm': 0.622, 'xgb': 0.613, 'lstm': 0.584, 'gru': 0.573, 'lstm_gru': 0.589, 'hybrid': 0.618}
+2026-09-29 00:45:35,137 INFO    [phase4] [2026-08-17 00:00:00+00:00] FULL retrain n=11556 in 21s | val AUC {'lgbm': 0.626, 'xgb': 0.617, 'lstm': 0.59, 'gru': 0.576, 'lstm_gru': 0.539, 'hybrid': 0.62}
+2026-09-29 00:46:05,506 INFO    [phase4] [2026-08-18 00:00:00+00:00] FULL retrain n=11848 in 21s | val AUC {'lgbm': 0.634, 'xgb': 0.623, 'lstm': 0.58, 'gru': 0.567, 'lstm_gru': 0.577, 'hybrid': 0.628}
+2026-09-29 00:46:42,089 INFO    [phase4] [2026-08-19 00:00:00+00:00] FULL retrain n=12045 in 27s | val AUC {'lgbm': 0.625, 'xgb': 0.615, 'lstm': 0.58, 'gru': 0.575, 'lstm_gru': 0.589, 'hybrid': 0.621}
+2026-09-29 00:48:06,832 INFO    [phase4] [2026-08-20 00:00:00+00:00] FULL retrain n=12422 in 76s | val AUC {'lgbm': 0.627, 'xgb': 0.618, 'lstm': 0.591, 'gru': 0.586, 'lstm_gru': 0.563, 'hybrid': 0.619}
+2026-09-29 00:48:46,701 INFO    [phase4] [2026-08-21 00:00:00+00:00] FULL retrain n=12769 in 31s | val AUC {'lgbm': 0.631, 'xgb': 0.628, 'lstm': 0.605, 'gru': 0.59, 'lstm_gru': 0.61, 'hybrid': 0.628}
+2026-09-29 00:49:23,898 INFO    [phase4] [2026-08-22 00:00:00+00:00] FULL retrain n=13284 in 27s | val AUC {'lgbm': 0.62, 'xgb': 0.624, 'lstm': 0.603, 'gru': 0.593, 'lstm_gru': 0.607, 'hybrid': 0.606}
+2026-09-29 00:49:53,443 INFO    [phase4] [2026-08-23 00:00:00+00:00] FULL retrain n=13865 in 19s | val AUC {'lgbm': 0.582, 'xgb': 0.59, 'lstm': 0.577, 'gru': 0.573, 'lstm_gru': 0.575, 'hybrid': 0.584}
+2026-09-29 00:50:24,713 INFO    [phase4] [2026-08-24 00:00:00+00:00] FULL retrain n=14525 in 20s | val AUC {'lgbm': 0.579, 'xgb': 0.578, 'lstm': 0.562, 'gru': 0.567, 'lstm_gru': 0.57, 'hybrid': 0.577}
+2026-09-29 00:50:58,041 INFO    [phase4] [2026-08-25 00:00:00+00:00] FULL retrain n=15177 in 21s | val AUC {'lgbm': 0.578, 'xgb': 0.572, 'lstm': 0.56, 'gru': 0.562, 'lstm_gru': 0.561, 'hybrid': 0.573}
+2026-09-29 00:51:31,126 INFO    [phase4] [2026-08-26 00:00:00+00:00] FULL retrain n=15672 in 21s | val AUC {'lgbm': 0.584, 'xgb': 0.575, 'lstm': 0.567, 'gru': 0.517, 'lstm_gru': 0.573, 'hybrid': 0.588}
+2026-09-29 00:53:05,561 INFO    [phase4] [2026-08-27 00:00:00+00:00] FULL retrain n=16049 in 82s | val AUC {'lgbm': 0.592, 'xgb': 0.584, 'lstm': 0.573, 'gru': 0.567, 'lstm_gru': 0.577, 'hybrid': 0.588}
+2026-09-29 00:53:43,807 INFO    [phase4] [2026-08-28 00:00:00+00:00] FULL retrain n=16342 in 25s | val AUC {'lgbm': 0.593, 'xgb': 0.591, 'lstm': 0.583, 'gru': 0.589, 'lstm_gru': 0.585, 'hybrid': 0.599}
+2026-09-29 00:54:19,567 INFO    [phase4] [2026-08-29 00:00:00+00:00] FULL retrain n=16742 in 22s | val AUC {'lgbm': 0.592, 'xgb': 0.588, 'lstm': 0.584, 'gru': 0.55, 'lstm_gru': 0.578, 'hybrid': 0.601}
+2026-09-29 00:55:02,917 INFO    [phase4] [2026-08-30 00:00:00+00:00] FULL retrain n=17037 in 28s | val AUC {'lgbm': 0.592, 'xgb': 0.586, 'lstm': 0.567, 'gru': 0.574, 'lstm_gru': 0.573, 'hybrid': 0.592}
+2026-09-29 00:55:46,095 INFO    [phase4] [2026-08-31 00:00:00+00:00] FULL retrain n=17385 in 28s | val AUC {'lgbm': 0.587, 'xgb': 0.585, 'lstm': 0.573, 'gru': 0.582, 'lstm_gru': 0.574, 'hybrid': 0.597}
+2026-09-29 00:56:33,011 INFO    [phase4] [2026-09-01 00:00:00+00:00] FULL retrain n=17678 in 32s | val AUC {'lgbm': 0.599, 'xgb': 0.6, 'lstm': 0.586, 'gru': 0.599, 'lstm_gru': 0.587, 'hybrid': 0.609}
+2026-09-29 00:57:19,476 INFO    [phase4] [2026-09-02 00:00:00+00:00] FULL retrain n=18091 in 31s | val AUC {'lgbm': 0.596, 'xgb': 0.595, 'lstm': 0.599, 'gru': 0.591, 'lstm_gru': 0.593, 'hybrid': 0.6}
+2026-09-29 00:59:05,764 INFO    [phase4] [2026-09-03 00:00:00+00:00] FULL retrain n=18552 in 90s | val AUC {'lgbm': 0.593, 'xgb': 0.594, 'lstm': 0.579, 'gru': 0.579, 'lstm_gru': 0.568, 'hybrid': 0.592}
+2026-09-29 00:59:51,989 INFO    [phase4] [2026-09-04 00:00:00+00:00] FULL retrain n=18996 in 31s | val AUC {'lgbm': 0.586, 'xgb': 0.585, 'lstm': 0.57, 'gru': 0.567, 'lstm_gru': 0.561, 'hybrid': 0.584}
+2026-09-29 01:00:34,388 INFO    [phase4] [2026-09-05 00:00:00+00:00] FULL retrain n=19462 in 27s | val AUC {'lgbm': 0.589, 'xgb': 0.591, 'lstm': 0.564, 'gru': 0.567, 'lstm_gru': 0.575, 'hybrid': 0.591}
+2026-09-29 01:01:11,858 INFO    [phase4] [2026-09-06 00:00:00+00:00] FULL retrain n=19886 in 22s | val AUC {'lgbm': 0.594, 'xgb': 0.6, 'lstm': 0.546, 'gru': 0.576, 'lstm_gru': 0.572, 'hybrid': 0.596}
+2026-09-29 01:01:55,202 INFO    [phase4] [2026-09-07 00:00:00+00:00] FULL retrain n=20272 in 28s | val AUC {'lgbm': 0.592, 'xgb': 0.593, 'lstm': 0.576, 'gru': 0.571, 'lstm_gru': 0.577, 'hybrid': 0.589}
+2026-09-29 01:02:37,595 INFO    [phase4] [2026-09-08 00:00:00+00:00] FULL retrain n=20819 in 27s | val AUC {'lgbm': 0.582, 'xgb': 0.587, 'lstm': 0.56, 'gru': 0.556, 'lstm_gru': 0.564, 'hybrid': 0.58}
+2026-09-29 01:03:20,421 INFO    [phase4] [2026-09-09 00:00:00+00:00] FULL retrain n=21454 in 28s | val AUC {'lgbm': 0.59, 'xgb': 0.588, 'lstm': 0.557, 'gru': 0.549, 'lstm_gru': 0.565, 'hybrid': 0.571}
+2026-09-29 01:05:28,168 INFO    [phase4] [2026-09-10 00:00:00+00:00] FULL retrain n=22027 in 112s | val AUC {'lgbm': 0.594, 'xgb': 0.592, 'lstm': 0.576, 'gru': 0.578, 'lstm_gru': 0.579, 'hybrid': 0.58}
+2026-09-29 01:06:24,564 INFO    [phase4] [2026-09-11 00:00:00+00:00] FULL retrain n=22546 in 40s | val AUC {'lgbm': 0.606, 'xgb': 0.6, 'lstm': 0.586, 'gru': 0.575, 'lstm_gru': 0.584, 'hybrid': 0.588}
+2026-09-29 01:07:20,030 INFO    [phase4] [2026-09-12 00:00:00+00:00] FULL retrain n=23051 in 39s | val AUC {'lgbm': 0.605, 'xgb': 0.6, 'lstm': 0.58, 'gru': 0.581, 'lstm_gru': 0.583, 'hybrid': 0.594}
+2026-09-29 01:08:16,117 INFO    [phase4] [2026-09-13 00:00:00+00:00] FULL retrain n=23477 in 39s | val AUC {'lgbm': 0.607, 'xgb': 0.601, 'lstm': 0.584, 'gru': 0.581, 'lstm_gru': 0.584, 'hybrid': 0.593}
+2026-09-29 01:09:13,709 INFO    [phase4] [2026-09-14 00:00:00+00:00] FULL retrain n=23911 in 40s | val AUC {'lgbm': 0.604, 'xgb': 0.601, 'lstm': 0.587, 'gru': 0.583, 'lstm_gru': 0.592, 'hybrid': 0.601}
+2026-09-29 01:10:18,824 INFO    [phase4] [2026-09-15 00:00:00+00:00] FULL retrain n=24366 in 48s | val AUC {'lgbm': 0.608, 'xgb': 0.607, 'lstm': 0.598, 'gru': 0.601, 'lstm_gru': 0.598, 'hybrid': 0.607}
+2026-09-29 01:11:28,128 INFO    [phase4] [2026-09-16 00:00:00+00:00] FULL retrain n=24843 in 52s | val AUC {'lgbm': 0.613, 'xgb': 0.614, 'lstm': 0.599, 'gru': 0.595, 'lstm_gru': 0.596, 'hybrid': 0.606}
+2026-09-29 01:13:57,609 INFO    [phase4] [2026-09-17 00:00:00+00:00] FULL retrain n=25310 in 132s | val AUC {'lgbm': 0.625, 'xgb': 0.622, 'lstm': 0.6, 'gru': 0.6, 'lstm_gru': 0.604, 'hybrid': 0.622}
+2026-09-29 01:15:02,456 INFO    [phase4] [2026-09-18 00:00:00+00:00] FULL retrain n=25911 in 46s | val AUC {'lgbm': 0.622, 'xgb': 0.62, 'lstm': 0.597, 'gru': 0.598, 'lstm_gru': 0.601, 'hybrid': 0.622}
+2026-09-29 01:16:13,277 INFO    [phase4] [2026-09-19 00:00:00+00:00] FULL retrain n=26525 in 52s | val AUC {'lgbm': 0.616, 'xgb': 0.615, 'lstm': 0.589, 'gru': 0.59, 'lstm_gru': 0.594, 'hybrid': 0.622}
+2026-09-29 01:17:40,598 INFO    [phase4] [2026-09-20 00:00:00+00:00] FULL retrain n=27163 in 69s | val AUC {'lgbm': 0.623, 'xgb': 0.619, 'lstm': 0.597, 'gru': 0.596, 'lstm_gru': 0.599, 'hybrid': 0.616}
+2026-09-29 01:18:57,956 INFO    [phase4] [2026-09-21 00:00:00+00:00] FULL retrain n=27838 in 58s | val AUC {'lgbm': 0.624, 'xgb': 0.622, 'lstm': 0.594, 'gru': 0.594, 'lstm_gru': 0.602, 'hybrid': 0.62}
+2026-09-29 01:20:11,216 INFO    [phase4] [2026-09-22 00:00:00+00:00] FULL retrain n=28476 in 55s | val AUC {'lgbm': 0.622, 'xgb': 0.619, 'lstm': 0.592, 'gru': 0.583, 'lstm_gru': 0.588, 'hybrid': 0.62}
+2026-09-29 01:21:35,292 INFO    [phase4] [2026-09-23 00:00:00+00:00] FULL retrain n=29058 in 65s | val AUC {'lgbm': 0.619, 'xgb': 0.617, 'lstm': 0.599, 'gru': 0.598, 'lstm_gru': 0.6, 'hybrid': 0.62}
+2026-09-29 01:24:12,584 INFO    [phase4] [2026-09-24 00:00:00+00:00] FULL retrain n=29719 in 138s | val AUC {'lgbm': 0.611, 'xgb': 0.609, 'lstm': 0.591, 'gru': 0.59, 'lstm_gru': 0.59, 'hybrid': 0.61}
+2026-09-29 01:25:26,310 INFO    [phase4] [2026-09-25 00:00:00+00:00] FULL retrain n=30374 in 54s | val AUC {'lgbm': 0.601, 'xgb': 0.603, 'lstm': 0.593, 'gru': 0.58, 'lstm_gru': 0.588, 'hybrid': 0.601}
+2026-09-29 01:26:35,084 INFO    [phase4] [2026-09-26 00:00:00+00:00] FULL retrain n=31027 in 49s | val AUC {'lgbm': 0.608, 'xgb': 0.61, 'lstm': 0.593, 'gru': 0.588, 'lstm_gru': 0.591, 'hybrid': 0.605}
+2026-09-29 01:27:45,394 INFO    [phase4] [2026-09-27 00:00:00+00:00] FULL retrain n=31580 in 49s | val AUC {'lgbm': 0.602, 'xgb': 0.605, 'lstm': 0.59, 'gru': 0.586, 'lstm_gru': 0.593, 'hybrid': 0.606}
+2026-09-29 01:29:17,659 INFO    [phase4] [2026-09-28 00:00:00+00:00] FULL retrain n=32229 in 71s | val AUC {'lgbm': 0.595, 'xgb': 0.599, 'lstm': 0.591, 'gru': 0.592, 'lstm_gru': 0.59, 'hybrid': 0.598}
+2026-09-29 01:29:35,049 INFO    [phase4] walk-forward done in 4497.4s
+2026-09-29 01:32:21,182 INFO    [phase4] production full bundle saved: n=32916 val AUC {'lgbm': 0.606, 'xgb': 0.608, 'lstm': 0.601, 'gru': 0.599, 'lstm_gru': 0.601, 'hybrid': 0.611}
+2026-09-29 01:32:24,665 INFO    [phase4] production fast bundle saved: n=8597 val AUC {'lgbm': 0.618, 'xgb': 0.621, 'hybrid': 0.633}
+2026-09-29 01:32:24,695 INFO    [phase4] OUT-OF-SAMPLE model quality:
+                       n     auc   brier  brier_climatology  logloss
+p_fast_lgbm      26830.0  0.5896  0.2391             0.2444   0.6710
+p_fast_xgb       26830.0  0.5899  0.2390             0.2444   0.6708
+p_fast_hybrid    26830.0  0.5946  0.2383             0.2444   0.6694
+p_full_lgbm      26830.0  0.5965  0.2382             0.2444   0.6720
+p_full_xgb       26830.0  0.5957  0.2388             0.2444   0.6798
+p_full_lstm      26830.0  0.5757  0.2412             0.2444   0.6786
+p_full_gru       26830.0  0.5721  0.2413             0.2444   0.6773
+p_full_lstm_gru  26830.0  0.5728  0.2417             0.2444   0.6801
+p_full_hybrid    26830.0  0.5926  0.2387             0.2444   0.6721
+p_ens            26830.0  0.5987  0.2374             0.2444   0.6674
+2026-09-29 01:32:24,697 INFO    [phase4] Ensemble reliability / lift (predicted P(win) decile -> realised):
+ bin    n  p_mean  win_rate   net_bp  hold_med
+   0 2683  0.2741    0.2978 -15.8508       9.0
+   1 2683  0.3267    0.3127 -21.3634      12.0
+   2 2683  0.3592    0.3366 -21.8016      11.0
+   3 2683  0.3905    0.3880 -19.4905      10.0
+   4 2683  0.4203    0.4346 -17.7502      10.0
+   5 2683  0.4462    0.4353 -21.8733       9.0
+   6 2683  0.4713    0.4905 -17.0576       8.0
+   7 2683  0.4938    0.4886 -20.2033       7.0
+   8 2683  0.5137    0.5371 -14.5980       6.0
+   9 2683  0.5493    0.5322 -18.1693       5.0
